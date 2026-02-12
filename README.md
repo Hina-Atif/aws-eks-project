@@ -46,6 +46,15 @@ aws-eks-project/
 
 - ---
 
+## 📂 Kubernetes Deployment
+
+All Kubernetes deployment files are stored in the `k8s/` folder:
+
+- `deployment.yaml` → Deploys a 2-replica Nginx application  
+- `service.yaml` → Exposes the Nginx deployment as a LoadBalancer service
+
+---
+
 ## 📌 Future Enhancements
 
 - CI/CD pipeline with Jenkins
@@ -60,4 +69,5 @@ aws-eks-project/
 
 Hina Atif  
 Cloud & DevOps Engineer
+
 
